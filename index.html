@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apuntes UAC - Prototipo</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <div id="notification" class="notification">
+            <i class="fas fa-check-circle"></i>
+            <span>¡Operación exitosa!</span>
+        </div>
+
+        <header class="uac-header">
+            <div class="header-content">
+                <div class="brand-info">
+                    <div class="brand-logo">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="brand-text">
+                        <h1>Apuntes UAC</h1>
+                        <div class="status-indicator">
+                            <span class="dot"></span>
+                            <p>Ingeniería de Sistemas</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="user-avatar">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Zidane" alt="Avatar">
+                </div>
+            </div>
+        </header>
+
+        <main id="main-content" class="main-scroll p-5 pb-24">
+            </main>
+
+        <nav class="bottom-nav">
+            <button onclick="showView('home')" id="nav-home" class="nav-item active">
+                <i class="fas fa-book-open"></i>
+                <span>CATÁLOGO</span>
+            </button>
+            <button onclick="showView('create')" id="nav-create" class="nav-item">
+                <i class="fas fa-plus-circle"></i>
+                <span>DONAR</span>
+            </button>
+            <button onclick="showView('profile')" id="nav-profile" class="nav-item">
+                <i class="fas fa-user-circle"></i>
+                <span>PERFIL</span>
+            </button>
+        </nav>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
